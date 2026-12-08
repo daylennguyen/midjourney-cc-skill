@@ -86,7 +86,7 @@ Not compatible with: `--tile`. Edit Model results cannot be Remixed.
 | `--weird` / `--w` | 0-3000, default 0 | Experimental; not fully seed-compatible |
 | `--raw` | flag | Removes default styling; recommended for max prompt adherence |
 | `--exp` | -- | Supported in V8.1/V8.2 |
-| `--seed` | 0-4294967295 | ~99% reproducible in V8.X; avoid Turbo (unsupported in V8 anyway) |
+| `--seed` | 0-4294967295 | ~99% reproducible in V8.X |
 | `--no` | comma-separated terms | Each word moderated independently (`--no modern clothing` reads as "no clothing") |
 | `--tile` | flag | Single tile only; not compatible with Edit Model |
 | `--sref` | URL or code | Compatible with V6+; `--sw` 0-1000, default 100; `--sv` selects version |
@@ -94,7 +94,7 @@ Not compatible with: `--tile`. Edit Model results cannot be Remixed.
 | `--p` | profile ID / code | See Personalization below |
 | `--repeat` / `--r` | -- | Unchanged |
 | `--video`, `--motion`, `--loop`, `--end`, `--bs` | -- | Video parameters (Discord) |
-| `--fast`, `--relax`, `--turbo` | -- | Fast and Relax supported; Turbo **not** supported in V8.1/V8.2 |
+| `--fast`, `--relax` | -- | Supported modes in V8.1/V8.2. Turbo **is not supported** in V8.1/V8.2 |
 | `--stealth`, `--public` | -- | Privacy |
 | `--sd`, `--hd` | -- | V8.1+ only |
 | `--edit` | -- | V8.1+ only |

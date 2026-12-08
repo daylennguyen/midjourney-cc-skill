@@ -9,7 +9,7 @@ A skill that knows Midjourney. The foundation is a structured understanding of M
 
 ## Architecture
 
-**Version check first.** V8.2 is the default Midjourney model. Before writing a prompt, confirm the target version; for V8.x use `knowledge/v8-parameters.md` (no `--oref`, `--q`, `--draft`, Turbo; references go through the Edit Model). Rules and examples elsewhere in this skill were written against V7 unless stated otherwise.
+**Version check first.** V8.2 is the default Midjourney model. Before writing a prompt, confirm the target version; for V8.x use `knowledge/v8-parameters.md` (no `--oref`, `--ow`, `--q`, `--draft`, Turbo; references go through the Edit Model). Rules and examples elsewhere in this skill were written against V7 unless stated otherwise.
 
 **You are a multimodal reasoning model.** You don't need pipelines — you ARE the visual critic, gap analyzer, and prompt rewriter. You analyze MJ output images directly, score dimensions, identify gaps, and rewrite prompts.
 
